@@ -6,6 +6,7 @@ from datetime import datetime
 
 from typing import Optional
 
+from config import settings
 from core.context import MarketContext
 from strategy.models import FinalDecision, SignalCandidate
 
@@ -126,19 +127,45 @@ def prepare_card(signal: SignalCandidate) -> str:
 
 def signal_card(signal: SignalCandidate, decision: FinalDecision) -> str:
     direction_icon = "🟢" if signal.direction == "BUY" else "🔴"
-    aligned = _extract_aligned_sources(signal)
+    structure = signal.direction.title()
+    trend = "N/A"
+    momentum = "N/A"
+    pattern = "N/A"
+    if signal.setup_tags:
+        pattern = ", ".join(signal.setup_tags)
+
+    # Derive lightweight debug hints from free-text reasons without touching strategy logic.
+    reason_blob = " ".join(signal.reasons).lower()
+    if any(k in reason_blob for k in ["bos up", "choch up", "bullish", "up bias"]):
+        trend = "UP"
+        momentum = "BULLISH"
+    elif any(k in reason_blob for k in ["bos down", "choch down", "bearish", "down bias"]):
+        trend = "DOWN"
+        momentum = "BEARISH"
+
+    if "fakeout" in reason_blob:
+        structure = "FAKEOUT"
+    elif "sweep" in reason_blob:
+        structure = "SWEEP"
+    elif "breakout" in reason_blob:
+        structure = "BREAKOUT"
+
     risk_value = abs(signal.entry - signal.sl) * signal.lot_size
 
     return (
-        f"🚨 ENTRY SIGNAL\n"
-        "══════════════════════════════════\n"
         f"{direction_icon} {signal.direction} SIGNAL\n"
-        f"Time: {signal.created_at.strftime('%Y-%m-%d %H:%M:%S')}\n"
+        f"{settings.SYMBOL}  {settings.TIMEFRAME}\n"
+        f"{signal.created_at.strftime('%Y-%m-%d %H:%M:%S')}\n"
+        "\n"
+        f"Price:       {_fmt_price(signal.entry)}\n"
+        f"Confidence:  {_fmt_pct(signal.confidence)}\n"
         "\n"
         "= SETUP =\n"
         f"Type: {signal.source}\n"
-        f"Aligned Sources: {', '.join(aligned)}\n"
-        f"Confidence: {_fmt_pct(signal.confidence)}\n"
+        f"Structure: {structure}\n"
+        f"Trend: {trend}\n"
+        f"Momentum: {momentum}\n"
+        f"Pattern: {pattern}\n"
         "\n"
         "= ENTRY =\n"
         f"Entry: {_fmt_price(signal.entry)}\n"
@@ -153,11 +180,12 @@ def signal_card(signal: SignalCandidate, decision: FinalDecision) -> str:
         f"Lot:        {signal.lot_size:.2f}\n"
         f"Risk:       {risk_value:.2f}\n"
         "\n"
-        "= REASON =\n"
+        "-- REASON --\n"
         f"{' ; '.join(signal.reasons)}\n"
         "\n"
-        "🧠 DECISION DEBUG\n"
-        f"Final Action: {decision.debug.final_action}\n"
-        f"Decision Reason: {decision.reason}\n"
-        "══════════════════════════════════"
+        "FIBO DEBUG\n"
+        f"Trend: {trend}\n"
+        f"Decision: {signal.direction}\n"
+        f"Reason: {decision.reason}\n"
+        f"Confidence: {_fmt_pct(signal.confidence)}"
     )

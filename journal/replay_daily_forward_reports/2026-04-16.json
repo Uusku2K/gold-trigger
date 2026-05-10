@@ -1,5 +1,5 @@
 {
-  "date": "2026-04-30",
+  "date": "2026-04-16",
   "total_paper_trades": 0,
   "wins": 0,
   "losses": 0,
@@ -15,7 +15,7 @@
   "worst_trade": 0.0,
   "consecutive_losses": 0,
   "missed_trades": 0,
-  "duplicate_blocks": 0,
+  "duplicate_blocks": 5,
   "invalidated_setups": 0,
   "expired_setups": 0,
   "health_warnings": 0,

@@ -1,0 +1,76 @@
+{
+  "forward_test_day_count": 1,
+  "total_paper_trades": 402,
+  "wins": 0,
+  "losses": 0,
+  "breakeven": 402,
+  "win_rate": 0.0,
+  "profit_factor": 0.0,
+  "total_r": 0.0,
+  "avg_r": 0.0,
+  "avg_trades_per_day": 402.0,
+  "best_day": {
+    "date": "2026-05-10",
+    "total_r": 0.0
+  },
+  "worst_day": {
+    "date": "2026-05-10",
+    "total_r": 0.0
+  },
+  "source_breakdown": {
+    "LONDON_NY_FAKEOUT": {
+      "trades": 343,
+      "wins": 0,
+      "losses": 0,
+      "total_r": 0.0
+    },
+    "RANGE_MIDLINE_RECLAIM": {
+      "trades": 59,
+      "wins": 0,
+      "losses": 0,
+      "total_r": 0.0
+    }
+  },
+  "session_breakdown": {
+    "ASIA": {
+      "trades": 258,
+      "wins": 0,
+      "losses": 0,
+      "total_r": 0.0
+    },
+    "LONDON": {
+      "trades": 27,
+      "wins": 0,
+      "losses": 0,
+      "total_r": 0.0
+    },
+    "LONDON_NEWYORK": {
+      "trades": 18,
+      "wins": 0,
+      "losses": 0,
+      "total_r": 0.0
+    },
+    "OFF_SESSION": {
+      "trades": 79,
+      "wins": 0,
+      "losses": 0,
+      "total_r": 0.0
+    },
+    "NEW_YORK": {
+      "trades": 20,
+      "wins": 0,
+      "losses": 0,
+      "total_r": 0.0
+    }
+  },
+  "duplicate_blocks": 402,
+  "missed_trades": 402,
+  "invalidated_setups": 402,
+  "expired_setups": 0,
+  "stop_warnings_count": 0,
+  "current_verdict": "WATCH",
+  "verdict_reasons": [
+    "Insufficient forward sample (1/5 days)"
+  ],
+  "updated_at": "2026-05-10 11:17:39"
+}
