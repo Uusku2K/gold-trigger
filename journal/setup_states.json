@@ -1,0 +1,26 @@
+{
+  "LONDON_NY_FAKEOUT:BUY:20260510095619:472401": {
+    "setup_id": "LONDON_NY_FAKEOUT:BUY:20260510095619:472401",
+    "source": "LONDON_NY_FAKEOUT",
+    "direction": "BUY",
+    "zone_low": 4722.81,
+    "zone_high": 4725.21,
+    "state": "EXPIRED",
+    "created_at": "2026-05-10 09:56:19",
+    "updated_at": "2026-05-10 10:56:20",
+    "expiry_time": "2026-05-10 10:56:19",
+    "invalidation_reason": ""
+  },
+  "RANGE_MIDLINE_RECLAIM:BUY:20260510095619:472401": {
+    "setup_id": "RANGE_MIDLINE_RECLAIM:BUY:20260510095619:472401",
+    "source": "RANGE_MIDLINE_RECLAIM",
+    "direction": "BUY",
+    "zone_low": 4722.87,
+    "zone_high": 4725.150000000001,
+    "state": "EXPIRED",
+    "created_at": "2026-05-10 09:56:19",
+    "updated_at": "2026-05-10 10:56:20",
+    "expiry_time": "2026-05-10 10:56:19",
+    "invalidation_reason": ""
+  }
+}

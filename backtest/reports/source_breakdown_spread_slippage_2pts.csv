@@ -1,0 +1,3 @@
+source,trades,wins,losses,breakeven,win_rate,gross_profit_r,gross_loss_r,total_r,avg_r_per_trade,profit_factor,trades_per_day
+LONDON_NY_FAKEOUT,253,125,92,36,49.41,296.25,92.0,204.25,0.81,3.22,1.0
+RANGE_MIDLINE_RECLAIM,35,15,16,4,42.86,31.05,16.0,15.05,0.43,1.94,1.0

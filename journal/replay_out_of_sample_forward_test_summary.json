@@ -1,0 +1,31 @@
+{
+  "forward_test_day_count": 0,
+  "total_paper_trades": 0,
+  "wins": 0,
+  "losses": 0,
+  "breakeven": 0,
+  "win_rate": 0.0,
+  "profit_factor": 0.0,
+  "total_r": 0.0,
+  "avg_r": 0.0,
+  "avg_trades_per_day": 0.0,
+  "best_day": {
+    "date": "N/A",
+    "total_r": 0.0
+  },
+  "worst_day": {
+    "date": "N/A",
+    "total_r": 0.0
+  },
+  "source_breakdown": {},
+  "session_breakdown": {},
+  "duplicate_blocks": 0,
+  "missed_trades": 0,
+  "invalidated_setups": 0,
+  "expired_setups": 0,
+  "stop_warnings_count": 0,
+  "current_verdict": "WATCH",
+  "verdict_reasons": [
+    "Insufficient forward sample (0/5 days)"
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "raw_mode": {
+    "trades": 288,
+    "win_rate": 48.61,
+    "profit_factor": 3.07,
+    "total_r": 223.5,
+    "max_dd_r": 7.0,
+    "trades_per_day": 4.114
+  },
+  "spread_cost_normal": {
+    "trades": 288,
+    "win_rate": 48.61,
+    "profit_factor": 3.04,
+    "total_r": 221.56,
+    "max_dd_r": 7.03,
+    "trades_per_day": 4.114
+  },
+  "spread_slippage_2_points": {
+    "trades": 288,
+    "win_rate": 48.61,
+    "profit_factor": 3.01,
+    "total_r": 219.62,
+    "max_dd_r": 7.07,
+    "trades_per_day": 4.114
+  },
+  "spread_slippage_5_points": {
+    "trades": 288,
+    "win_rate": 48.61,
+    "profit_factor": 2.93,
+    "total_r": 213.8,
+    "max_dd_r": 7.18,
+    "trades_per_day": 4.114
+  },
+  "spread_slippage_10_points": {
+    "trades": 288,
+    "win_rate": 48.61,
+    "profit_factor": 2.8,
+    "total_r": 204.1,
+    "max_dd_r": 7.35,
+    "trades_per_day": 4.114
+  }
+}

@@ -1,0 +1,886 @@
+{
+  "label": "FULL",
+  "start_date": "2026-01-23",
+  "end_date": "2026-05-08",
+  "total_candles": 100000,
+  "total_trades": 288,
+  "winning_trades": 140,
+  "losing_trades": 108,
+  "breakeven_trades": 40,
+  "win_rate": 48.61,
+  "gross_profit_rr": 327.3,
+  "gross_loss_rr": 108.0,
+  "total_profit_rr": 219.3,
+  "profit_factor": 3.03,
+  "max_drawdown_pct": 0.65,
+  "final_equity": 1219.3,
+  "avg_trades_per_day": 4.11,
+  "trading_days": 70,
+  "avg_profit_per_trade": 0.76,
+  "stability": {
+    "max_consecutive_wins": 9,
+    "max_consecutive_losses": 10,
+    "best_day": "2026-02-20",
+    "best_day_r": 8.48,
+    "worst_day": "2026-02-26",
+    "worst_day_r": -5.0,
+    "worst_3day_r": -4.63,
+    "worst_5day_r": 0.0
+  },
+  "by_source": {
+    "LONDON_NY_FAKEOUT": {
+      "trades": 253,
+      "wins": 125,
+      "losses": 92,
+      "breakeven": 36,
+      "win_rate": 49.41,
+      "gross_profit_r": 296.25,
+      "gross_loss_r": 92.0,
+      "total_r": 204.25,
+      "avg_r_per_trade": 0.81,
+      "profit_factor": 3.22,
+      "trades_per_day": 1.0
+    },
+    "RANGE_MIDLINE_RECLAIM": {
+      "trades": 35,
+      "wins": 15,
+      "losses": 16,
+      "breakeven": 4,
+      "win_rate": 42.86,
+      "gross_profit_r": 31.05,
+      "gross_loss_r": 16.0,
+      "total_r": 15.05,
+      "avg_r_per_trade": 0.43,
+      "profit_factor": 1.94,
+      "trades_per_day": 1.0
+    }
+  },
+  "by_grade": {
+    "A": {
+      "trades": 288,
+      "wins": 140,
+      "losses": 108,
+      "breakeven": 40,
+      "win_rate": 48.61,
+      "gross_profit_r": 327.3,
+      "gross_loss_r": 108.0,
+      "total_r": 219.3,
+      "avg_r_per_trade": 0.76,
+      "profit_factor": 3.03,
+      "trades_per_day": 1.0
+    }
+  },
+  "by_session": {
+    "ASIA": {
+      "trades": 226,
+      "wins": 108,
+      "losses": 85,
+      "breakeven": 33,
+      "win_rate": 47.79,
+      "gross_profit_r": 254.76,
+      "gross_loss_r": 85.0,
+      "total_r": 169.76,
+      "avg_r_per_trade": 0.75,
+      "profit_factor": 3.0,
+      "trades_per_day": 1.0
+    },
+    "OFF_SESSION": {
+      "trades": 30,
+      "wins": 15,
+      "losses": 9,
+      "breakeven": 6,
+      "win_rate": 50.0,
+      "gross_profit_r": 35.25,
+      "gross_loss_r": 9.0,
+      "total_r": 26.25,
+      "avg_r_per_trade": 0.88,
+      "profit_factor": 3.92,
+      "trades_per_day": 1.0
+    },
+    "LONDON": {
+      "trades": 20,
+      "wins": 9,
+      "losses": 11,
+      "breakeven": 0,
+      "win_rate": 45.0,
+      "gross_profit_r": 20.13,
+      "gross_loss_r": 11.0,
+      "total_r": 9.13,
+      "avg_r_per_trade": 0.46,
+      "profit_factor": 1.83,
+      "trades_per_day": 1.0
+    },
+    "LONDON_NEWYORK": {
+      "trades": 7,
+      "wins": 5,
+      "losses": 2,
+      "breakeven": 0,
+      "win_rate": 71.43,
+      "gross_profit_r": 10.65,
+      "gross_loss_r": 2.0,
+      "total_r": 8.65,
+      "avg_r_per_trade": 1.24,
+      "profit_factor": 5.33,
+      "trades_per_day": 1.0
+    },
+    "NEW_YORK": {
+      "trades": 5,
+      "wins": 3,
+      "losses": 1,
+      "breakeven": 1,
+      "win_rate": 60.0,
+      "gross_profit_r": 6.51,
+      "gross_loss_r": 1.0,
+      "total_r": 5.51,
+      "avg_r_per_trade": 1.1,
+      "profit_factor": 6.51,
+      "trades_per_day": 1.0
+    }
+  },
+  "by_direction": {
+    "BUY": {
+      "trades": 163,
+      "wins": 75,
+      "losses": 64,
+      "breakeven": 24,
+      "win_rate": 46.01,
+      "gross_profit_r": 175.95,
+      "gross_loss_r": 64.0,
+      "total_r": 111.95,
+      "avg_r_per_trade": 0.69,
+      "profit_factor": 2.75,
+      "trades_per_day": 1.0
+    },
+    "SELL": {
+      "trades": 125,
+      "wins": 65,
+      "losses": 44,
+      "breakeven": 16,
+      "win_rate": 52.0,
+      "gross_profit_r": 151.35,
+      "gross_loss_r": 44.0,
+      "total_r": 107.35,
+      "avg_r_per_trade": 0.86,
+      "profit_factor": 3.44,
+      "trades_per_day": 1.0
+    }
+  },
+  "daily_report": [
+    {
+      "date": "2026-01-27",
+      "trades": 4,
+      "wins": 3,
+      "losses": 1,
+      "breakeven": 0,
+      "total_r": 6.11,
+      "cumulative_r": 6.11,
+      "max_intraday_dd_r": 0.1
+    },
+    {
+      "date": "2026-01-28",
+      "trades": 5,
+      "wins": 4,
+      "losses": 1,
+      "breakeven": 0,
+      "total_r": 8.48,
+      "cumulative_r": 14.59,
+      "max_intraday_dd_r": 0.1
+    },
+    {
+      "date": "2026-01-29",
+      "trades": 2,
+      "wins": 2,
+      "losses": 0,
+      "breakeven": 0,
+      "total_r": 4.74,
+      "cumulative_r": 19.33,
+      "max_intraday_dd_r": 0.0
+    },
+    {
+      "date": "2026-02-03",
+      "trades": 1,
+      "wins": 1,
+      "losses": 0,
+      "breakeven": 0,
+      "total_r": 2.07,
+      "cumulative_r": 21.4,
+      "max_intraday_dd_r": 0.0
+    },
+    {
+      "date": "2026-02-04",
+      "trades": 1,
+      "wins": 1,
+      "losses": 0,
+      "breakeven": 0,
+      "total_r": 2.07,
+      "cumulative_r": 23.47,
+      "max_intraday_dd_r": 0.0
+    },
+    {
+      "date": "2026-02-05",
+      "trades": 1,
+      "wins": 1,
+      "losses": 0,
+      "breakeven": 0,
+      "total_r": 2.37,
+      "cumulative_r": 25.84,
+      "max_intraday_dd_r": 0.0
+    },
+    {
+      "date": "2026-02-06",
+      "trades": 5,
+      "wins": 3,
+      "losses": 2,
+      "breakeven": 0,
+      "total_r": 5.11,
+      "cumulative_r": 30.95,
+      "max_intraday_dd_r": 0.19
+    },
+    {
+      "date": "2026-02-09",
+      "trades": 4,
+      "wins": 2,
+      "losses": 2,
+      "breakeven": 0,
+      "total_r": 2.74,
+      "cumulative_r": 33.69,
+      "max_intraday_dd_r": 0.1
+    },
+    {
+      "date": "2026-02-10",
+      "trades": 3,
+      "wins": 0,
+      "losses": 0,
+      "breakeven": 3,
+      "total_r": 0.0,
+      "cumulative_r": 33.69,
+      "max_intraday_dd_r": 0.0
+    },
+    {
+      "date": "2026-02-11",
+      "trades": 5,
+      "wins": 4,
+      "losses": 1,
+      "breakeven": 0,
+      "total_r": 8.48,
+      "cumulative_r": 42.17,
+      "max_intraday_dd_r": 0.1
+    },
+    {
+      "date": "2026-02-12",
+      "trades": 4,
+      "wins": 0,
+      "losses": 1,
+      "breakeven": 3,
+      "total_r": -1.0,
+      "cumulative_r": 41.17,
+      "max_intraday_dd_r": 0.19
+    },
+    {
+      "date": "2026-02-13",
+      "trades": 5,
+      "wins": 1,
+      "losses": 1,
+      "breakeven": 3,
+      "total_r": 1.37,
+      "cumulative_r": 42.54,
+      "max_intraday_dd_r": 0.1
+    },
+    {
+      "date": "2026-02-16",
+      "trades": 5,
+      "wins": 3,
+      "losses": 1,
+      "breakeven": 1,
+      "total_r": 6.11,
+      "cumulative_r": 48.65,
+      "max_intraday_dd_r": 0.19
+    },
+    {
+      "date": "2026-02-17",
+      "trades": 5,
+      "wins": 2,
+      "losses": 3,
+      "breakeven": 0,
+      "total_r": 1.74,
+      "cumulative_r": 50.39,
+      "max_intraday_dd_r": 0.29
+    },
+    {
+      "date": "2026-02-18",
+      "trades": 5,
+      "wins": 1,
+      "losses": 3,
+      "breakeven": 1,
+      "total_r": -0.63,
+      "cumulative_r": 49.76,
+      "max_intraday_dd_r": 0.28
+    },
+    {
+      "date": "2026-02-19",
+      "trades": 5,
+      "wins": 4,
+      "losses": 1,
+      "breakeven": 0,
+      "total_r": 8.48,
+      "cumulative_r": 58.24,
+      "max_intraday_dd_r": 0.09
+    },
+    {
+      "date": "2026-02-20",
+      "trades": 5,
+      "wins": 4,
+      "losses": 1,
+      "breakeven": 0,
+      "total_r": 8.48,
+      "cumulative_r": 66.72,
+      "max_intraday_dd_r": 0.09
+    },
+    {
+      "date": "2026-02-23",
+      "trades": 5,
+      "wins": 2,
+      "losses": 3,
+      "breakeven": 0,
+      "total_r": 1.74,
+      "cumulative_r": 68.46,
+      "max_intraday_dd_r": 0.28
+    },
+    {
+      "date": "2026-02-24",
+      "trades": 5,
+      "wins": 3,
+      "losses": 2,
+      "breakeven": 0,
+      "total_r": 5.11,
+      "cumulative_r": 73.57,
+      "max_intraday_dd_r": 0.19
+    },
+    {
+      "date": "2026-02-25",
+      "trades": 2,
+      "wins": 0,
+      "losses": 2,
+      "breakeven": 0,
+      "total_r": -2.0,
+      "cumulative_r": 71.57,
+      "max_intraday_dd_r": 0.19
+    },
+    {
+      "date": "2026-02-26",
+      "trades": 5,
+      "wins": 0,
+      "losses": 5,
+      "breakeven": 0,
+      "total_r": -5.0,
+      "cumulative_r": 66.57,
+      "max_intraday_dd_r": 0.65
+    },
+    {
+      "date": "2026-02-27",
+      "trades": 5,
+      "wins": 1,
+      "losses": 0,
+      "breakeven": 4,
+      "total_r": 2.37,
+      "cumulative_r": 68.94,
+      "max_intraday_dd_r": 0.43
+    },
+    {
+      "date": "2026-03-02",
+      "trades": 3,
+      "wins": 3,
+      "losses": 0,
+      "breakeven": 0,
+      "total_r": 6.51,
+      "cumulative_r": 75.45,
+      "max_intraday_dd_r": 0.21
+    },
+    {
+      "date": "2026-03-03",
+      "trades": 5,
+      "wins": 2,
+      "losses": 3,
+      "breakeven": 0,
+      "total_r": 1.74,
+      "cumulative_r": 77.19,
+      "max_intraday_dd_r": 0.19
+    },
+    {
+      "date": "2026-03-04",
+      "trades": 5,
+      "wins": 2,
+      "losses": 2,
+      "breakeven": 1,
+      "total_r": 2.74,
+      "cumulative_r": 79.93,
+      "max_intraday_dd_r": 0.28
+    },
+    {
+      "date": "2026-03-05",
+      "trades": 5,
+      "wins": 2,
+      "losses": 2,
+      "breakeven": 1,
+      "total_r": 2.74,
+      "cumulative_r": 82.67,
+      "max_intraday_dd_r": 0.19
+    },
+    {
+      "date": "2026-03-06",
+      "trades": 5,
+      "wins": 1,
+      "losses": 4,
+      "breakeven": 0,
+      "total_r": -1.93,
+      "cumulative_r": 80.74,
+      "max_intraday_dd_r": 0.28
+    },
+    {
+      "date": "2026-03-09",
+      "trades": 5,
+      "wins": 4,
+      "losses": 1,
+      "breakeven": 0,
+      "total_r": 8.18,
+      "cumulative_r": 88.92,
+      "max_intraday_dd_r": 0.37
+    },
+    {
+      "date": "2026-03-10",
+      "trades": 5,
+      "wins": 2,
+      "losses": 3,
+      "breakeven": 0,
+      "total_r": 1.44,
+      "cumulative_r": 90.36,
+      "max_intraday_dd_r": 0.18
+    },
+    {
+      "date": "2026-03-11",
+      "trades": 3,
+      "wins": 3,
+      "losses": 0,
+      "breakeven": 0,
+      "total_r": 6.81,
+      "cumulative_r": 97.17,
+      "max_intraday_dd_r": 0.0
+    },
+    {
+      "date": "2026-03-12",
+      "trades": 2,
+      "wins": 1,
+      "losses": 0,
+      "breakeven": 1,
+      "total_r": 2.37,
+      "cumulative_r": 99.54,
+      "max_intraday_dd_r": 0.0
+    },
+    {
+      "date": "2026-03-13",
+      "trades": 5,
+      "wins": 3,
+      "losses": 2,
+      "breakeven": 0,
+      "total_r": 5.11,
+      "cumulative_r": 104.65,
+      "max_intraday_dd_r": 0.18
+    },
+    {
+      "date": "2026-03-16",
+      "trades": 5,
+      "wins": 3,
+      "losses": 1,
+      "breakeven": 1,
+      "total_r": 5.81,
+      "cumulative_r": 110.46,
+      "max_intraday_dd_r": 0.09
+    },
+    {
+      "date": "2026-03-17",
+      "trades": 5,
+      "wins": 3,
+      "losses": 2,
+      "breakeven": 0,
+      "total_r": 5.11,
+      "cumulative_r": 115.57,
+      "max_intraday_dd_r": 0.09
+    },
+    {
+      "date": "2026-03-18",
+      "trades": 2,
+      "wins": 1,
+      "losses": 1,
+      "breakeven": 0,
+      "total_r": 1.37,
+      "cumulative_r": 116.94,
+      "max_intraday_dd_r": 0.09
+    },
+    {
+      "date": "2026-03-19",
+      "trades": 5,
+      "wins": 3,
+      "losses": 0,
+      "breakeven": 2,
+      "total_r": 6.81,
+      "cumulative_r": 123.75,
+      "max_intraday_dd_r": 0.0
+    },
+    {
+      "date": "2026-03-20",
+      "trades": 3,
+      "wins": 2,
+      "losses": 1,
+      "breakeven": 0,
+      "total_r": 3.74,
+      "cumulative_r": 127.49,
+      "max_intraday_dd_r": 0.09
+    },
+    {
+      "date": "2026-03-24",
+      "trades": 1,
+      "wins": 0,
+      "losses": 0,
+      "breakeven": 1,
+      "total_r": 0.0,
+      "cumulative_r": 127.49,
+      "max_intraday_dd_r": 0.0
+    },
+    {
+      "date": "2026-03-25",
+      "trades": 5,
+      "wins": 3,
+      "losses": 2,
+      "breakeven": 0,
+      "total_r": 5.11,
+      "cumulative_r": 132.6,
+      "max_intraday_dd_r": 0.09
+    },
+    {
+      "date": "2026-03-26",
+      "trades": 5,
+      "wins": 3,
+      "losses": 2,
+      "breakeven": 0,
+      "total_r": 4.81,
+      "cumulative_r": 137.41,
+      "max_intraday_dd_r": 0.18
+    },
+    {
+      "date": "2026-03-27",
+      "trades": 3,
+      "wins": 3,
+      "losses": 0,
+      "breakeven": 0,
+      "total_r": 7.11,
+      "cumulative_r": 144.52,
+      "max_intraday_dd_r": 0.0
+    },
+    {
+      "date": "2026-03-30",
+      "trades": 5,
+      "wins": 2,
+      "losses": 2,
+      "breakeven": 1,
+      "total_r": 2.74,
+      "cumulative_r": 147.26,
+      "max_intraday_dd_r": 0.17
+    },
+    {
+      "date": "2026-03-31",
+      "trades": 5,
+      "wins": 2,
+      "losses": 3,
+      "breakeven": 0,
+      "total_r": 1.74,
+      "cumulative_r": 149.0,
+      "max_intraday_dd_r": 0.26
+    },
+    {
+      "date": "2026-04-01",
+      "trades": 2,
+      "wins": 0,
+      "losses": 2,
+      "breakeven": 0,
+      "total_r": -2.0,
+      "cumulative_r": 147.0,
+      "max_intraday_dd_r": 0.43
+    },
+    {
+      "date": "2026-04-02",
+      "trades": 5,
+      "wins": 3,
+      "losses": 2,
+      "breakeven": 0,
+      "total_r": 5.11,
+      "cumulative_r": 152.11,
+      "max_intraday_dd_r": 0.23
+    },
+    {
+      "date": "2026-04-06",
+      "trades": 5,
+      "wins": 2,
+      "losses": 2,
+      "breakeven": 1,
+      "total_r": 2.74,
+      "cumulative_r": 154.85,
+      "max_intraday_dd_r": 0.17
+    },
+    {
+      "date": "2026-04-07",
+      "trades": 2,
+      "wins": 1,
+      "losses": 0,
+      "breakeven": 1,
+      "total_r": 2.37,
+      "cumulative_r": 157.22,
+      "max_intraday_dd_r": 0.0
+    },
+    {
+      "date": "2026-04-08",
+      "trades": 5,
+      "wins": 0,
+      "losses": 4,
+      "breakeven": 1,
+      "total_r": -4.0,
+      "cumulative_r": 153.22,
+      "max_intraday_dd_r": 0.35
+    },
+    {
+      "date": "2026-04-09",
+      "trades": 5,
+      "wins": 1,
+      "losses": 3,
+      "breakeven": 1,
+      "total_r": -0.63,
+      "cumulative_r": 152.59,
+      "max_intraday_dd_r": 0.6
+    },
+    {
+      "date": "2026-04-10",
+      "trades": 5,
+      "wins": 3,
+      "losses": 1,
+      "breakeven": 1,
+      "total_r": 5.81,
+      "cumulative_r": 158.4,
+      "max_intraday_dd_r": 0.49
+    },
+    {
+      "date": "2026-04-13",
+      "trades": 4,
+      "wins": 2,
+      "losses": 2,
+      "breakeven": 0,
+      "total_r": 2.74,
+      "cumulative_r": 161.14,
+      "max_intraday_dd_r": 0.17
+    },
+    {
+      "date": "2026-04-14",
+      "trades": 4,
+      "wins": 2,
+      "losses": 2,
+      "breakeven": 0,
+      "total_r": 2.74,
+      "cumulative_r": 163.88,
+      "max_intraday_dd_r": 0.17
+    },
+    {
+      "date": "2026-04-15",
+      "trades": 5,
+      "wins": 2,
+      "losses": 2,
+      "breakeven": 1,
+      "total_r": 2.44,
+      "cumulative_r": 166.32,
+      "max_intraday_dd_r": 0.09
+    },
+    {
+      "date": "2026-04-16",
+      "trades": 5,
+      "wins": 4,
+      "losses": 1,
+      "breakeven": 0,
+      "total_r": 7.88,
+      "cumulative_r": 174.2,
+      "max_intraday_dd_r": 0.17
+    },
+    {
+      "date": "2026-04-17",
+      "trades": 2,
+      "wins": 1,
+      "losses": 1,
+      "breakeven": 0,
+      "total_r": 1.37,
+      "cumulative_r": 175.57,
+      "max_intraday_dd_r": 0.09
+    },
+    {
+      "date": "2026-04-20",
+      "trades": 3,
+      "wins": 0,
+      "losses": 3,
+      "breakeven": 0,
+      "total_r": -3.0,
+      "cumulative_r": 172.57,
+      "max_intraday_dd_r": 0.26
+    },
+    {
+      "date": "2026-04-21",
+      "trades": 5,
+      "wins": 1,
+      "losses": 3,
+      "breakeven": 1,
+      "total_r": -0.63,
+      "cumulative_r": 171.94,
+      "max_intraday_dd_r": 0.43
+    },
+    {
+      "date": "2026-04-22",
+      "trades": 5,
+      "wins": 2,
+      "losses": 3,
+      "breakeven": 0,
+      "total_r": 1.74,
+      "cumulative_r": 173.68,
+      "max_intraday_dd_r": 0.25
+    },
+    {
+      "date": "2026-04-23",
+      "trades": 4,
+      "wins": 2,
+      "losses": 2,
+      "breakeven": 0,
+      "total_r": 2.74,
+      "cumulative_r": 176.42,
+      "max_intraday_dd_r": 0.14
+    },
+    {
+      "date": "2026-04-24",
+      "trades": 5,
+      "wins": 3,
+      "losses": 0,
+      "breakeven": 2,
+      "total_r": 7.11,
+      "cumulative_r": 183.53,
+      "max_intraday_dd_r": 0.08
+    },
+    {
+      "date": "2026-04-27",
+      "trades": 5,
+      "wins": 2,
+      "losses": 2,
+      "breakeven": 1,
+      "total_r": 2.74,
+      "cumulative_r": 186.27,
+      "max_intraday_dd_r": 0.17
+    },
+    {
+      "date": "2026-04-28",
+      "trades": 5,
+      "wins": 3,
+      "losses": 0,
+      "breakeven": 2,
+      "total_r": 7.11,
+      "cumulative_r": 193.38,
+      "max_intraday_dd_r": 0.0
+    },
+    {
+      "date": "2026-04-29",
+      "trades": 5,
+      "wins": 3,
+      "losses": 0,
+      "breakeven": 2,
+      "total_r": 7.11,
+      "cumulative_r": 200.49,
+      "max_intraday_dd_r": 0.0
+    },
+    {
+      "date": "2026-04-30",
+      "trades": 3,
+      "wins": 2,
+      "losses": 1,
+      "breakeven": 0,
+      "total_r": 3.74,
+      "cumulative_r": 204.23,
+      "max_intraday_dd_r": 0.08
+    },
+    {
+      "date": "2026-05-01",
+      "trades": 5,
+      "wins": 2,
+      "losses": 2,
+      "breakeven": 1,
+      "total_r": 2.74,
+      "cumulative_r": 206.97,
+      "max_intraday_dd_r": 0.08
+    },
+    {
+      "date": "2026-05-04",
+      "trades": 3,
+      "wins": 2,
+      "losses": 1,
+      "breakeven": 0,
+      "total_r": 3.74,
+      "cumulative_r": 210.71,
+      "max_intraday_dd_r": 0.08
+    },
+    {
+      "date": "2026-05-05",
+      "trades": 5,
+      "wins": 2,
+      "losses": 3,
+      "breakeven": 0,
+      "total_r": 1.74,
+      "cumulative_r": 212.45,
+      "max_intraday_dd_r": 0.25
+    },
+    {
+      "date": "2026-05-06",
+      "trades": 4,
+      "wins": 1,
+      "losses": 3,
+      "breakeven": 0,
+      "total_r": -0.63,
+      "cumulative_r": 211.82,
+      "max_intraday_dd_r": 0.22
+    },
+    {
+      "date": "2026-05-07",
+      "trades": 4,
+      "wins": 2,
+      "losses": 0,
+      "breakeven": 2,
+      "total_r": 4.74,
+      "cumulative_r": 216.56,
+      "max_intraday_dd_r": 0.1
+    },
+    {
+      "date": "2026-05-08",
+      "trades": 4,
+      "wins": 2,
+      "losses": 2,
+      "breakeven": 0,
+      "total_r": 2.74,
+      "cumulative_r": 219.3,
+      "max_intraday_dd_r": 0.16
+    }
+  ],
+  "rejected_setups_by_reason": {
+    "No candidates": 75669,
+    "Lifecycle PREPARE": 6044,
+    "Grade C: no trade": 4979,
+    "SL too large vs ATR": 4612,
+    "Lifecycle ENTRY_READY": 4264,
+    "A+ requires RR >= 3": 2121,
+    "Score conflict <= 2": 743,
+    "Grade B: alert only": 264,
+    "Daily guard blocked": 114,
+    "Volatility not acceptable": 72
+  },
+  "robustness_flags": {
+    "disable_candidates": [],
+    "strict_mode_candidates": []
+  }
+}

@@ -1,0 +1,4 @@
+"""Feature flags."""
+
+ENABLE_NEWS_SPIKE_FADE = False
+ENABLE_ALL_SKELETON_RADARS = True
